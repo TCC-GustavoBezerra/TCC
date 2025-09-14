@@ -1,0 +1,51 @@
+{
+  "name": "nuxt-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "start": "node .output/server/index.mjs"
+  },
+  "dependencies": {
+    "@floating-ui/react": "^0.27.13",
+    "@nuxt/ui": "^4.0.0-alpha.1",
+    "@pinia/nuxt": "^0.11.2",
+    "@tiptap/extension-drag-handle": "^3.3.1",
+    "@tiptap/extension-font-family": "^3.3.1",
+    "@tiptap/extension-highlight": "^3.3.1",
+    "@tiptap/extension-image": "^3.3.1",
+    "@tiptap/extension-link": "^3.3.1",
+    "@tiptap/extension-placeholder": "^3.3.1",
+    "@tiptap/extension-text-align": "^3.3.1",
+    "@tiptap/extension-text-style": "^3.3.1",
+    "@tiptap/extension-typography": "^3.3.1",
+    "@tiptap/extension-underline": "^3.3.1",
+    "@tiptap/extension-youtube": "^3.3.1",
+    "@tiptap/pm": "^3.0.7",
+    "@tiptap/starter-kit": "^3.0.7",
+    "@tiptap/vue-3": "^3.0.7",
+    "@vueuse/integrations": "^13.9.0",
+    "bcryptjs": "^3.0.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.16.4",
+    "nuxt": "^4.0.0",
+    "pinia": "^3.0.3",
+    "react-hotkeys-hook": "^5.1.0",
+    "sortablejs": "^1.15.6",
+    "vue": "^3.5.17",
+    "vue-router": "^4.5.1",
+    "yup": "^1.6.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/typography": "^0.5.16",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/sortablejs": "^1.15.8",
+    "sass": "^1.89.2",
+    "sass-embedded": "^1.89.2"
+  }
+}
